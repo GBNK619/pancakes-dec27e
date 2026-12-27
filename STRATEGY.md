@@ -45,3 +45,5 @@ Writes the line plus a trailing newline to
 `${MAKEFUN_OUTPUT_DIR:-/output}/entry.txt` and logs the line with its
 character count. Deterministic: no randomness, no network, no dependencies
 beyond Node's standard library.
+
+Validated locally before submission.
